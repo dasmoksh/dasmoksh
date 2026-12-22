@@ -1,6 +1,6 @@
 # Hi, I'm Moksh Das 👋
 
-### **Computer Science & Engineering Student** | **Cybersecurity Enthusiast**
+### **Computer Science & Engineering Student**
 
 ---
 
@@ -31,10 +31,6 @@
 ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![JavaFX](https://img.shields.io/badge/JavaFX-%23FF0000.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 
-### 🛡️ Cybersecurity & Networking
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-
 ### 🔧 Build Tools & DevOps
 ![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
@@ -54,8 +50,12 @@
 <br>
 
 <details>
-<summary><b>📂 More Tools (AI/ML, Cloud & Design)</b></summary>
+<summary><b>📂 More Tools (Security, AI/ML, Cloud & Design)</b></summary>
 <br>
+
+### 🛡️ Cybersecurity & Networking
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 
 ### 🤖 AI / ML & Data Science
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
